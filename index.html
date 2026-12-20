@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Arslan Shahzad | Senior PHP Full Stack Developer</title>
+    <title>Arslan Shahzad | Senior E-commerce &amp; ERP Integration Developer</title>
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -20,13 +20,13 @@
                 <li><a href="#experience">Experience</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
-            <div class="hamburger">
+            <button type="button" class="hamburger" aria-label="Open navigation" aria-expanded="false" aria-controls="mobile-navigation">
                 <span></span>
                 <span></span>
                 <span></span>
-            </div>
+            </button>
         </div>
-        <div class="container mobile-nav-links">
+        <div class="container mobile-nav-links" id="mobile-navigation">
             <ul class="nav-links">
                 <li><a href="#about">About</a></li>
                 <li><a href="#skills">Skills</a></li>
@@ -43,20 +43,20 @@
             <div class="hero-content">
                 <p class="greeting">Hello, I'm</p>
                 <h1>Arslan Shahzad</h1>
-                <h2>Senior PHP Full Stack Developer</h2>
-                <p class="tagline">Specializing in <span class="highlight">Shopify</span>, <span class="highlight">WordPress</span> & Custom PHP Solutions</p>
+                <h2>Senior E-commerce &amp; ERP Integration Developer</h2>
+                <p class="tagline">Specializing in <span class="highlight">Shopify</span>, <span class="highlight">NetSuite</span>, <span class="highlight">Celigo</span> &amp; Custom E-commerce Solutions</p>
                 <div class="hero-stats">
                     <div class="stat">
-                        <span class="stat-number">5+</span>
+                        <span class="stat-number">6+</span>
                         <span class="stat-label">Years Experience</span>
                     </div>
                     <div class="stat">
-                        <span class="stat-number">30+</span>
-                        <span class="stat-label">WordPress Sites</span>
+                        <span class="stat-number">15+</span>
+                        <span class="stat-label">API Integrations</span>
                     </div>
                     <div class="stat">
                         <span class="stat-number">50+</span>
-                        <span class="stat-label">Projects Delivered</span>
+                        <span class="stat-label">Production Sites Managed</span>
                     </div>
                 </div>
                 <div class="hero-buttons">
@@ -64,6 +64,15 @@
                     <a href="#contact" class="btn btn-secondary">Hire Me</a>
                 </div>
             </div>
+            <aside class="integration-preview" aria-label="Current integration project">
+                <h2>Shopify and NetSuite integration</h2>
+                <div class="integration-node"><strong>Shopify</strong><small>Sales storefront</small></div>
+                <div class="integration-connector"><span aria-hidden="true">&#8597;</span> Two-way data sync</div>
+                <div class="integration-node"><strong>Celigo</strong><small>Custom integration flows</small></div>
+                <div class="integration-connector"><span aria-hidden="true">&#8597;</span> Two-way data sync</div>
+                <div class="integration-node"><strong>NetSuite</strong><small>ERP and saved searches</small></div>
+                <p class="integration-note">Custom shipping rates and wholesale functionality.</p>
+            </aside>
         </div>
     </section>
 
@@ -73,20 +82,20 @@
             <h2 class="section-title">About Me</h2>
             <div class="about-content">
                 <div class="about-text">
-                    <p>Results-driven Senior PHP Developer with <strong>5+ years</strong> of experience delivering high-performance e-commerce solutions. I specialize in building custom WordPress themes and plugins, Shopify stores with Liquid templating, and scalable PHP applications.</p>
-                    <p>My portfolio includes high-traffic websites like <strong>iHeartDogs</strong> and <strong>iHeartCats</strong>, major brands like <strong>Taylor Farms</strong> and <strong>Earthbound Farm</strong>, and 30+ custom WordPress solutions built from scratch — no page builders.</p>
-                    <p>I focus on clean code, performance optimization (40% faster load times), and solutions that drive results (15% improved conversion rates).</p>
+                    <p>Senior E-commerce and ERP Integration Developer with <strong>6+ years</strong> of experience building and maintaining production web applications, storefronts, custom apps, and integrations. I work with Shopify, BigCommerce, NetSuite SuiteCommerce, Magento, WordPress, and PHP.</p>
+                    <p>My current project connects <strong>Shopify and NetSuite</strong> in both directions using Celigo custom flows and NetSuite saved searches. I have also built dealership and wholesale functionality and a custom Pacejet shipping-rate integration deployed on a GoDaddy VPS.</p>
+                    <p>My portfolio includes iHeartDogs, iHeartCats, Taylor Farms, and Earthbound Farm. I have led a six-person development team and managed more than 50 production websites. Based in Lahore, Pakistan, I hold a BS in Computer Science from the University of Gujrat and am open to remote opportunities.</p>
                 </div>
                 <div class="about-highlights">
                     <div class="highlight-card">
                         <i class="fas fa-rocket"></i>
                         <h4>Performance</h4>
-                        <p>40% faster load times</p>
+                        <p>Up to 40% lower page load times</p>
                     </div>
                     <div class="highlight-card">
                         <i class="fas fa-chart-line"></i>
-                        <h4>Conversions</h4>
-                        <p>15% improvement</p>
+                        <h4>Integrations</h4>
+                        <p>15+ API and payment integrations</p>
                     </div>
                     <div class="highlight-card">
                         <i class="fas fa-server"></i>
@@ -133,9 +142,12 @@
                     <h3><i class="fas fa-shopping-cart"></i> E-commerce</h3>
                     <div class="skill-tags">
                         <span>Shopify (Liquid)</span>
+                        <span>Shopify Apps</span>
+                        <span>Custom Sections &amp; Widgets</span>
                         <span>WooCommerce</span>
                         <span>BigCommerce (Stencil)</span>
                         <span>Payment Gateways</span>
+                        <span>Magento</span>
                     </div>
                 </div>
                 <div class="skill-category">
@@ -146,7 +158,23 @@
                         <span>Custom Plugins</span>
                         <span>Multisite</span>
                         <span>Elementor</span>
+                        <span>Bricks</span>
+                        <span>Divi</span>
+                        <span>WPBakery</span>
                         <span>Duda</span>
+                        <span>Kajabi</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3><i class="fas fa-network-wired"></i> ERP &amp; Integrations</h3>
+                    <div class="skill-tags">
+                        <span>NetSuite ERP</span>
+                        <span>NetSuite SuiteCommerce</span>
+                        <span>Saved Searches</span>
+                        <span>Celigo Custom Flows</span>
+                        <span>Pacejet Shipping Rates</span>
+                        <span>Bidirectional Data Sync</span>
+                        <span>Wholesale &amp; Dealership Apps</span>
                     </div>
                 </div>
                 <div class="skill-category">
@@ -157,6 +185,10 @@
                         <span>Apache</span>
                         <span>CI/CD</span>
                         <span>Performance Optimization</span>
+                        <span>VPS Hosting</span>
+                        <span>cPanel &amp; DNS</span>
+                        <span>Site Migration &amp; Maintenance</span>
+                        <span>Security Remediation</span>
                     </div>
                 </div>
             </div>
@@ -172,8 +204,45 @@
                 <button class="filter-btn" data-filter="wordpress">WordPress</button>
                 <button class="filter-btn" data-filter="ecommerce">E-commerce</button>
                 <button class="filter-btn" data-filter="corporate">Corporate</button>
+                <button class="filter-btn" data-filter="integration">Integrations</button>
             </div>
             <div class="projects-grid">
+                <!-- Recent integration and custom development projects -->
+                <div class="project-card featured" data-category="ecommerce integration">
+                    <div class="project-info">
+                        <span class="project-tag">In Progress</span>
+                        <h3>Shopify &amp; NetSuite ERP Integration</h3>
+                        <p>Created NetSuite saved searches and custom Celigo flows for two-way data exchange between Shopify and NetSuite.</p>
+                        <div class="project-tech">
+                            <span>Shopify</span>
+                            <span>NetSuite ERP</span>
+                            <span>Celigo</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card featured" data-category="ecommerce integration">
+                    <div class="project-info">
+                        <span class="project-tag">Custom Integration</span>
+                        <h3>Pacejet Shipping &amp; Wholesale Apps</h3>
+                        <p>Built a custom Pacejet shipping-rate integration deployed on a GoDaddy VPS and custom app functionality supporting dealership and wholesale programs.</p>
+                        <div class="project-tech">
+                            <span>Shopify Apps</span>
+                            <span>Pacejet</span>
+                            <span>GoDaddy VPS</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card featured" data-category="ecommerce">
+                    <div class="project-info">
+                        <span class="project-tag">Security &amp; Recovery</span>
+                        <h3>Magento Site Recovery</h3>
+                        <p>Investigated and remediated a compromised Magento site and applied security patches.</p>
+                        <div class="project-tech">
+                            <span>Magento</span>
+                            <span>Security Patching</span>
+                        </div>
+                    </div>
+                </div>
                 <!-- Featured Projects -->
                 <div class="project-card featured" data-category="wordpress ecommerce">
                     <div class="project-image">
@@ -443,14 +512,28 @@
                 <div class="timeline-item">
                     <div class="timeline-dot"></div>
                     <div class="timeline-content">
-                        <span class="timeline-date">Mar 2025 – Present</span>
+                        <span class="timeline-date">Feb 2026 &ndash; Present</span>
+                        <h3>Senior Full Stack Developer</h3>
+                        <h4>Savvy Programmers | Lahore, Pakistan</h4>
+                        <ul>
+                            <li>Develop BigCommerce Stencil themes, custom widgets, and apps.</li>
+                            <li>Build NetSuite SuiteCommerce extensions and customize products, shipping methods, and themes.</li>
+                            <li>Lead custom WordPress development, including plugins, page builders, migrations, domains, and DNS.</li>
+                            <li>Develop and maintain Shopify stores using Liquid, custom sections, and theme modifications.</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">Mar 2025 &ndash; Jan 2026</span>
                         <h3>Senior PHP Full Stack Developer</h3>
                         <h4>iSoft-Technologies | Lahore, Pakistan</h4>
                         <ul>
-                            <li>Lead development of 20+ web platforms (BigCommerce, Shopify, WordPress)</li>
+                            <li>Led development of 20+ web platforms (BigCommerce, Shopify, WordPress)</li>
                             <li>Developed custom e-commerce solutions using BigCommerce Stencil, Shopify Liquid,  
                                 and Duda templates</li>
-                            <li>Created 20+ custom WordPress themes and plugins. </li>
+                            <li>Created 10+ custom WordPress themes and plugins. </li>
                             <li>Integrated 15+ third-party APIs and payment gateways</li>
                             <li>Improved site performance with 40% faster page load times</li>
                             <li>Collaborated cross-functionally using Git version control and code reviews</li>
@@ -525,7 +608,7 @@
     <section id="contact" class="contact">
         <div class="container">
             <h2 class="section-title">Let's Work Together</h2>
-            <p class="contact-subtitle">Have a project in mind? Let's discuss how I can help.</p>
+            <p class="contact-subtitle">Based in Lahore, Pakistan and open to remote roles and client projects. Let's discuss how I can help.</p>
             <div class="contact-cards">
                 <a href="mailto:arslanshahzad528@gmail.com" class="contact-card">
                     <i class="fas fa-envelope"></i>
@@ -549,7 +632,7 @@
     <!-- Footer -->
     <footer class="footer">
         <div class="container">
-            <p>&copy; 2025 Arslan Shahzad. All rights reserved.</p>
+            <p>&copy; 2026 Arslan Shahzad. All rights reserved.</p>
         </div>
     </footer>
 
