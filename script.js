@@ -9,7 +9,8 @@ document.addEventListener("DOMContentLoaded", () => {
     if (hamburger) {
         hamburger.addEventListener('click', () => {
             hamburger.classList.toggle('active');
-            mobileNav.classList.toggle('active');
+            const open = mobileNav.classList.toggle('active');
+            hamburger.setAttribute('aria-expanded', String(open));
         });
     }
 
@@ -18,6 +19,7 @@ document.addEventListener("DOMContentLoaded", () => {
         link.addEventListener('click', () => {
             hamburger.classList.remove('active');
             mobileNav.classList.remove('active');
+            hamburger.setAttribute('aria-expanded', 'false');
         });
     });
 
@@ -26,6 +28,7 @@ document.addEventListener("DOMContentLoaded", () => {
         if (!hamburger.contains(e.target) && !mobileNav.contains(e.target)) {
             hamburger.classList.remove('active');
             mobileNav.classList.remove('active');
+            hamburger.setAttribute('aria-expanded', 'false');
         }
     });
 
@@ -57,7 +60,12 @@ document.addEventListener("DOMContentLoaded", () => {
     document.querySelectorAll('a[href^="#"]').forEach(anchor => {
         anchor.addEventListener('click', function (e) {
             e.preventDefault();
-            const target = document.querySelector(this.getAttribute('href'));
+            const href = this.getAttribute('href');
+            if (href === '#') {
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+                return;
+            }
+            const target = document.querySelector(href);
             if (target) {
                 target.scrollIntoView({
                     behavior: 'smooth'
@@ -66,16 +74,5 @@ document.addEventListener("DOMContentLoaded", () => {
         });
     });
 
-    // Navbar background on scroll
-    const navbar = document.querySelector('.navbar');
-    window.addEventListener('scroll', () => {
-        if (navbar) {
-            if (window.scrollY > 50) {
-                navbar.style.background = 'rgba(15, 23, 42, 0.98)';
-            } else {
-                navbar.style.background = 'rgba(15, 23, 42, 0.95)';
-            }
-        }
-    });
 
 });
